@@ -30,6 +30,24 @@ For the moment though, they just hang out and one blocks your path across a brid
 
 # Combat
 
+Currently combat is started by running through foliage, although in the future I may add sprites to the actual world and have encounters be started by running into them. Each piece of foliage can be assigned a different type which defines the encounters you might have when running through it, or it can be given not type in which case you well never encounter monsters running through it. 
+
+Already in my starting area I have created the five different foliage types of fields, forest, rocky, river, and dead. each has the potential to encounter a different set of creatures although many creatures have yet to be added. There can also be different levels of difficulty with in a type which will change the types, quantity and level of creatures you can encounter.
+
+## Fields
+
+## Forest
+
+## Rocky
+![Screenshot_20220508-073627_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167304400-12b5451c-32a5-4741-8f27-a8d33d3809b3.jpg)
+
+## River
+
+## Dead
+
+When you walk behind an object like a tree a blue solid version of yourself will show around you so that you can still tell where you are. Similarly if there are important objects like shrubs which could cause encounters hidden behind other objects they will show in grey.
+
+![Screenshot_20220508-073439_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167304519-39e45b18-be97-4c5b-bbc1-1bb648d13a87.jpg)
 
 # Maps
 ## World Map
