@@ -28,9 +28,13 @@ The story line behind this is that you are actually from a village that is destr
 
 For the moment though, they just hang out and one blocks your path across a bridge. 
 
+If more then one player is online you will be able to see each others characters in real time on the map. 
+
+![Screenshot_20220508-105822_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167309152-907c43dc-8980-437e-9a3f-3a87e57fba76.jpg)
+
 # Encounters
 
-Currently combat is started by running through foliage, although in the future I may add sprites to the actual world and have encounters be started by running into them. Each piece of foliage can be assigned a different type which defines the encounters you might have when running through it, or it can be given not type in which case you well never encounter monsters running through it. 
+Currently combat is started by running through foliage, although in the future I may add sprites to the actual world and have encounters be started by running into them. Each piece of foliage can be assigned a different type which defines the encounters you might have when running through it, or it can be given not type in which case you well never encounter monsters running through it.  
 
 Already in my starting area I have created the five different foliage types of fields, forest, rocky, river, and dead. each has the potential to encounter a different set of creatures although many creatures have yet to be added. There can also be different levels of difficulty with in a type which will change the types, quantity and level of creatures you can encounter.
 
@@ -57,7 +61,9 @@ When you walk behind an object like a tree a blue solid version of yourself will
 
 # Combat
 
-Once in combat you will have one minute to review your own creatures and those of your enemy. The time remaining can be seen counting down on a button in the bottom left corner of the screen. At any time you can hit the button to start the combat early. If in a pvp battle both players will need to hit the button in order for the remaining wait time to be skipped.
+Once in combat you will have one minute to review your own creatures and those of your enemy. The time remaining can be seen counting down on a button in the bottom left corner of the screen. At any time you can hit the button to start the combat early. If in a pvp battle both players will need to hit the button in order for the remaining wait time to be skipped. To enter combat with another player simply tap on them when out of combat.
+
+![Screenshot_20220508-105838_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167309155-13f12180-a800-444f-a2d6-4fb9fcbde7f9.jpg)
 
 You can have at most 16 creatures per side in a battle however that is only if the creatures are very small. Larger creatures take up more space so you can have fewer in combat. As you can see in the screen shot bellow, one bull takes up the same amount of space as two wolves or four giant wasps. Since positioning on screen does not effect combat your creatures will automatically be arranged by the game to use the optimum amount of space to allow for more creatures to be deployed. In the future I intend to add reserves as well so that an army could have more then the number of units that can fit on screen but only the creatures on screen can actively participate in the fight. 
 
