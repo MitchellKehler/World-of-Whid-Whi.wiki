@@ -65,9 +65,10 @@ Once the combat starts creatures will begin receiving turns. When it is one of y
 
 ![Screenshot_20220508-075910_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305121-bc5b443d-a18b-4c50-906e-9811ba07296b.jpg)
 
-The blue and red areas on the map are their only to make it clear who's creatures are who's. You can make it less pronounced or remove it and some of the other informational details entirely by toggling the combat lines button at the bottom middle of the screen. 
-![Combat Lines Toggle Button](https://user-images.githubusercontent.com/31861294/167305389-f8c9a921-644d-4e08-8677-22acccecb56f.png)
+The blue and red areas on the map are their only to make it clear who's creatures are who's. You can make it less pronounced or remove it and some of the other informational details entirely by toggling the ![Combat Lines Toggle Button](https://user-images.githubusercontent.com/31861294/167305531-30ffa89f-f951-4f62-8684-9120336b426e.png) button at the bottom middle of the screen.
+
 
 ![Screenshot_20220508-075957_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305200-d5c410d8-6929-4cc4-b72c-d856b63f4048.jpg)
 ![Screenshot_20220508-080006_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305210-b17b5716-f485-4683-992a-a576b7825029.jpg)
+
 
