@@ -12,6 +12,17 @@ Currently creating a character is as simple as adding their name since all we ar
 
 # Out of Combat
 
+Out of combat you will find yourself as a small kid with a spear. At the moment the kid changes direction to face the direction you are walking but that is all. In the future they would be automated to actually walk and eventually I intend to allow you to choose your appearance to a more detailed level and possibly have your appearance change weather you like it or not depending on what happens to you in the world.
+
+![Screenshot_20220508-073218_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167303368-5250d1c3-dc4c-4ea3-9ce4-747409637ac1.jpg)
+
+The intention is for the floating wraith like creatures to be NPCs that you can talk to. You will get a bit of a tutorial on how to play by talking to them and completing basic quests they assign you until the quests eventually lead you out of this place into the main world. 
+
+The story line behind this is that you are actually from a village that is destroyed but you are the last of a bloodline they swore to protect. Instead of keeping the bloodline prosperous to avoid it being wiped out they got complacent and let it get wiped out. Then when they realized they were at risk of breaking their oath they brought you back to life having been the last of the blood line to be killed. They then continue to bring you back when ever you die to keep from breaking their oath which explains your immortality. It's a bit of dark hummer which the game will likely have lots of.
+
+![Screenshot_20220508-073232_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167303646-b9fefe17-7c15-4485-9b4d-d3d6b5e7f531.jpg)
+
+For the moment though, they just hang out and one blocks your path across a bridge. 
 
 # Combat
 
