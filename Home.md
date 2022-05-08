@@ -28,7 +28,7 @@ The story line behind this is that you are actually from a village that is destr
 
 For the moment though, they just hang out and one blocks your path across a bridge. 
 
-# Combat
+# Encounters
 
 Currently combat is started by running through foliage, although in the future I may add sprites to the actual world and have encounters be started by running into them. Each piece of foliage can be assigned a different type which defines the encounters you might have when running through it, or it can be given not type in which case you well never encounter monsters running through it. 
 
@@ -49,6 +49,19 @@ When you walk behind an object like a tree a blue solid version of yourself will
 
 ![Screenshot_20220508-073439_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167304519-39e45b18-be97-4c5b-bbc1-1bb648d13a87.jpg)
 
-# Maps
-## World Map
-## Region Maps
+# Combat
+
+Once in combat you will have one minute to review your own creatures and those of your enemy. The time remaining can be seen counting down on a button in the bottom left corner of the screen. At any time you can hit the button to start the combat early. If in a pvp battle both players will need to hit the button in order for the remaining wait time to be skipped.
+
+You can have at most 16 creatures per side in a battle however that is only if the creatures are very small. Larger creatures take up more space so you can have fewer in combat. As you can see in the screen shot bellow, one bull takes up the same amount of space as two wolves or four giant wasps. Since positioning on screen does not effect combat your creatures will automatically be arranged by the game to use the optimum amount of space to allow for more creatures to be deployed. In the future I intend to add reserves as well so that an army could have more then the number of units that can fit on screen but only the creatures on screen can actively participate in the fight. 
+
+![Screenshot_20220508-075833_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167304722-c2e4fccd-15c9-4a41-bc1b-dabdf347fe97.jpg)
+
+There is an information ("i") button next to each creature. You can hit that button at any time to view more details about the creature however you will not be about to select their abilities if it is not their turn. 
+
+![Screenshot_20220508-080859_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305112-b3fec49c-b635-4ffa-9c20-66ef79236869.jpg)
+
+Once the combat starts creatures will begin receiving turns. When it is one of your creatures turns a white mist will appear behind the creature as an indicator. When it is your creatures turn you can still click on the information button, but you can also click on the creature itself. When you do the ability buttons will now be clickable. 
+
+![Screenshot_20220508-075910_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305121-bc5b443d-a18b-4c50-906e-9811ba07296b.jpg)
+
