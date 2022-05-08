@@ -80,4 +80,14 @@ When you select a target the mist will change color form light red to dark red i
 
 You can see how much time you have left to select a move counting down on the button in the bottom left. If no move is selected when the time runs out your creature will wait by default. If not all targets are selected when the time runs out the remaining targets will be picked randomly. You skip the remainder of the creatures turn by tapping the button in the bottom left.
 
-Turn taking is a bit different in this game then most others. Creatures get a chance to choose their next move immediately at the start of combat and after finishing their previous move. However after choosing their move their creature will not execute it until they are next in line to act. Some moves take longer then others which will make your creature have to wait in the que for longer. Faster creatures will be able to perform moves faster but will still be impacted by the speed of the move they choose.
+Turn taking is a bit different in this game then most others. Creatures get a chance to choose their next move immediately at the start of combat and after finishing their previous move. However after choosing their move their creature will not execute it until they are next in line to act. Some moves take longer then others which will make your creature have to wait in the que for longer. Faster creatures will be able to perform moves faster but will still be impacted by the speed of the move they choose. If a move can no longer be performed when the time comes for it to be executed, for example the target is already dead, the turn is lost and the creature simply selects it's next move so it is important to plan you your creatures actions well.
+
+Once it is time for a creatures previously selected move to be executed the creature will move to the target of the move and perform an animation. Other animations will also accompany the move, for example an attack move will have a hit animation appear over the target as the move is performed. Different moves have different hit animations. For instance a physical attack will have a standard dark red animation where as a poison attack will have a green animation and a scratch hit animation will look different from a bite. 
+
+![Screenshot_20220508-080323_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167306433-27c74a20-819f-4dfb-98c1-1a92f1e0e186.jpg)
+![Screenshot_20220508-080333_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167306440-0124d175-3b76-41eb-9de6-c8240ad50ee8.jpg)
+
+You can see a creatures health and initiative bars bellow the creature. When a creature hits 0 hit points it dies. Dead creatures will no longer show health or initiative and will not receive turns or show up as target options.
+
+![Screenshot_20220508-081202_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167306324-49800fde-92e5-4e31-8e30-d16c9c845392.jpg)
+ 
