@@ -1,3 +1,7 @@
+# Welcome to Whid Whi
+
+Here is a quick explanation of what you will find in the current version of the game. I will try to keep updating this page as I continue to develop it.
+
 # Log In Menus
 
 A login system has just been added to allow you to store your data and begin to actually develop a persistent character. At this time only your position in the world is saved and remembered for when you sign in next however saving additional information such as which creatures you own, their level and stats, and their health and statuses, is all on the way.
