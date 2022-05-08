@@ -67,8 +67,17 @@ Once the combat starts creatures will begin receiving turns. When it is one of y
 
 The blue and red areas on the map are their only to make it clear who's creatures are who's. You can make it less pronounced or remove it and some of the other informational details entirely by toggling the ![Combat Lines Toggle Button](https://user-images.githubusercontent.com/31861294/167305531-30ffa89f-f951-4f62-8684-9120336b426e.png) button at the bottom middle of the screen.
 
-
 ![Screenshot_20220508-075957_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305200-d5c410d8-6929-4cc4-b72c-d856b63f4048.jpg)
 ![Screenshot_20220508-080006_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305210-b17b5716-f485-4683-992a-a576b7825029.jpg)
 
+Once a move is selected the available targets will be indicated by more mist. Currently only offensive moves are available and so the mist is always red and behind enemies but in the future there will be defensive moves, buffs, and debuffs which will each be indicated by a different color of mist and will have different target options. 
 
+![Screenshot_20220508-075939_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305750-d2decda3-c5ef-4251-b927-47088822eee0.jpg)
+
+When you select a target the mist will change color form light red to dark red indicating the target was selected. Some moves can select more then one target which will result in the first target's mist color changing while the mist remains behind the other target options. Once the maximum number of targets has been selected the mist will disappear from behind all unselected targets. You can always deselect a target by tapping it again or change moves entirely by selecting a new move the same way the current move was selected. 
+
+![Screenshot_20220508-075921_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167305998-c6ab33c3-8941-4d2a-9ed5-4f7f3e5f8b2c.jpg)
+
+You can see how much time you have left to select a move counting down on the button in the bottom left. If no move is selected when the time runs out your creature will wait by default. If not all targets are selected when the time runs out the remaining targets will be picked randomly. You skip the remainder of the creatures turn by tapping the button in the bottom left.
+
+Turn taking is a bit different in this game then most others. Creatures get a chance to choose their next move immediately at the start of combat and after finishing their previous move. However after choosing their move their creature will not execute it until they are next in line to act. Some moves take longer then others which will make your creature have to wait in the que for longer. Faster creatures will be able to perform moves faster but will still be impacted by the speed of the move they choose.
