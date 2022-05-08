@@ -36,14 +36,22 @@ Already in my starting area I have created the five different foliage types of f
 
 ## Fields
 
+![Screenshot_20220508-081214_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167306491-efd12d7b-95f2-4d4d-a146-7781688e6130.jpg)
+
 ## Forest
+
+![Screenshot_20220508-073311_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167306484-89a3f78f-c192-49d3-a72b-9c17d150664e.jpg)
 
 ## Rocky
 ![Screenshot_20220508-073627_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167304400-12b5451c-32a5-4741-8f27-a8d33d3809b3.jpg)
 
 ## River
 
+![Screenshot_20220508-073538_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167306476-b8a4e3da-9dd6-4310-a190-49ca81799a60.jpg)
+
 ## Dead
+
+![Screenshot_20220508-073439_World of Whid Whi](https://user-images.githubusercontent.com/31861294/167306481-eeec0e85-db6b-4303-a12a-2de45ae2b676.jpg)
 
 When you walk behind an object like a tree a blue solid version of yourself will show around you so that you can still tell where you are. Similarly if there are important objects like shrubs which could cause encounters hidden behind other objects they will show in grey.
 
