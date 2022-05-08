@@ -16,6 +16,5 @@ Finally I want creatures to level up and evolve based off of a variety of unique
 
 ## High Level Roadmap
 
-
-## Next Steps
+This roadmap intentionally does not go into any details and the items on it will like take long periods of time to complete. It is just to give some idea of what my plans are for the project. I hope to add a more detailed roadmap on a separate page later.
 
